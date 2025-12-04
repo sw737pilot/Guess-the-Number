@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number - Scientist's Challenge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landing-page" class="page active">
+        <div class="chalkboard-container">
+            <div class="chalkboard-bg"></div>
+            
+            <!-- Floating mathematical symbols -->
+            <div class="symbol symbol-1">π</div>
+            <div class="symbol symbol-2">Σ</div>
+            <div class="symbol symbol-3">∫</div>
+            <div class="symbol symbol-4">∞</div>
+            <div class="symbol symbol-5">√</div>
+            <div class="symbol symbol-6">∂</div>
+            <div class="symbol symbol-7">∇</div>
+            <div class="symbol symbol-8">α</div>
+            <div class="symbol symbol-9">β</div>
+            <div class="symbol symbol-10">γ</div>
+            <div class="symbol symbol-11">θ</div>
+            <div class="symbol symbol-12">λ</div>
+            
+            <!-- Decorative equations -->
+            <div class="equation equation-1">E = mc²</div>
+            <div class="equation equation-2">f(x) = x²</div>
+            <div class="equation equation-3">∫₀^∞ e⁻ˣ dx = 1</div>
+            
+            <!-- Main content -->
+            <div class="landing-content">
+                <h1 class="chalk-title">The Number Guessing Experiment</h1>
+                <p class="chalk-subtitle">A Mathematical Challenge</p>
+                <p class="chalk-question">Want to play a guessing game?</p>
+                <button id="start-btn" class="chalk-button">Start Game</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Page -->
+    <div id="game-page" class="page">
+        <div class="game-container">
+            <div class="game-header">
+                <h2 class="game-title">Guess the Number</h2>
+                <p class="game-subtitle">Between 1 and 100</p>
+            </div>
+            
+            <div class="game-stats">
+                <div class="stat-item">
+                    <span class="stat-label">Guesses Remaining:</span>
+                    <span id="guesses-left" class="stat-value">10</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Total Guesses:</span>
+                    <span id="total-guesses" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Winning Streak:</span>
+                    <span id="winning-streak" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Best Score:</span>
+                    <span id="best-score" class="stat-value">—</span>
+                </div>
+            </div>
+            
+            <div class="game-feedback" id="feedback"></div>
+            
+            <div class="game-input-section">
+                <input 
+                    type="number" 
+                    id="guess-input" 
+                    class="guess-input" 
+                    placeholder="Enter your guess..."
+                    min="1" 
+                    max="100"
+                    autofocus
+                >
+                <button id="submit-btn" class="submit-button">Submit Guess</button>
+            </div>
+            
+            <div class="guess-history" id="guess-history"></div>
+            
+            <!-- Win/Lose Messages -->
+            <div id="win-message" class="message-box hidden">
+                <h3 class="message-title">🎉 Congratulations! 🎉</h3>
+                <p class="message-text">You guessed the number!</p>
+                <p class="message-detail" id="win-detail"></p>
+                <button id="play-again-win" class="play-again-btn">Play Again</button>
+            </div>
+            
+            <div id="lose-message" class="message-box hidden">
+                <h3 class="message-title">Game Over</h3>
+                <p class="message-text">You've used all 10 guesses!</p>
+                <p class="message-detail">The number was <span id="secret-number"></span></p>
+                <button id="play-again-lose" class="play-again-btn">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
