@@ -235,9 +235,14 @@ body {
 }
 
 .highlight-range {
-    color: #ffd700;
+    color: #000;
     font-weight: bold;
-    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+    font-size: 1.1em;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 0.2em 0.4em;
+    border-radius: 4px;
+    text-shadow: none;
+    display: inline-block;
 }
 
 .game-stats {
