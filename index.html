@@ -46,7 +46,7 @@
         <div class="game-container">
             <div class="game-header">
                 <h2 class="game-title">Guess the Number</h2>
-                <p class="game-subtitle">Between 1 and 100</p>
+                <p class="game-subtitle">Between <span class="highlight-range">1 and 100</span></p>
             </div>
             
             <div class="game-stats">
@@ -72,12 +72,10 @@
             
             <div class="game-input-section">
                 <input 
-                    type="number" 
+                    type="tel" 
                     id="guess-input" 
                     class="guess-input" 
                     placeholder="Enter your guess..."
-                    min="1" 
-                    max="100"
                     inputmode="numeric"
                     pattern="[0-9]*"
                     autofocus

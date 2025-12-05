@@ -234,6 +234,12 @@ body {
     font-style: italic;
 }
 
+.highlight-range {
+    color: #ffd700;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
 .game-stats {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
